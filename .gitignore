@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+cloudops.db
+venv/
+.env
+*.log
